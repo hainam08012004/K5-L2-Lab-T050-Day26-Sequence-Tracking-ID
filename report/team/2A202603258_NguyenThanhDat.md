@@ -3,8 +3,8 @@
 ## 1. Thông tin thành viên
 
 - Họ tên: Nguyễn Thành Đạt (`NGUYENTHANHDATHH`)
-- MSSV: [Điền MSSV của bạn]
-- Email: [Điền Email của bạn]
+- MSSV: 2A202603258
+- Email: nguyenthanhdatvn2005@gmail.com
 - STT trong nhóm (khớp `6.json`): 6
 - Khúc phụ trách (frame): `17–24`
 - Vai trò trong nhóm: Viết báo cáo (tổng hợp `report/team/group_report.md`; QC khúc 1)

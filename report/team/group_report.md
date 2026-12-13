@@ -6,14 +6,14 @@
 - Số thành viên: 6
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
-| STT | Họ tên / GitHub                            | MSSV (tự điền) | Khúc (frame) | Vai trò                 |
-| --: | ------------------------------------------ | -------------- | ------------ | ----------------------- |
-|   1 | Nguyễn Hải Nam (`hainam08012004`)          | [Điền MSSV]    | 0–3          | Trưởng nhóm             |
-|   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | [Điền MSSV]    | 3–6          | Giữ guideline           |
-|   3 | Đặng Văn Lý (`Dang-Van-Ly`)                | [Điền MSSV]    | 6–9          | Giữ sổ ID               |
-|   4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | B22DCCN606     | 9–12         | QC                      |
-|   5 | G. Bảo (`GBao294`)                         | [Điền MSSV]    | 12–17        | Kiểm hướng & kích thước |
-|   6 | Nguyễn Thành Đạt (`NGUYENTHANHDATHH`)      | 2A202603258    | 17–24        | Viết báo cáo            |
+| STT | Họ tên / GitHub                            | MSSV        | Khúc (frame) | Vai trò                 |
+| --: | ------------------------------------------ | ----------- | ------------ | ----------------------- |
+|   1 | Nguyễn Hải Nam (`hainam08012004`)          | 2A202603309 | 0–3          | Trưởng nhóm             |
+|   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | 2A202604061 | 3–6          | Giữ guideline           |
+|   3 | Đặng Thị Vân Ly (`Dang-Van-Ly`)            | 2A202603315 | 6–9          | Giữ sổ ID               |
+|   4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | 2A202604034 | 9–12         | QC                      |
+|   5 | G. Bảo (`GBao294`)                         | [Điền MSSV] | 12–17        | Kiểm hướng & kích thước |
+|   6 | Nguyễn Thành Đạt (`NGUYENTHANHDATHH`)      | 2A202603258 | 17–24        | Viết báo cáo            |
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
 
@@ -37,7 +37,9 @@ Số liệu từ công cụ `tools/ghep.py` ở lần ghép trên bản gốc `g
 
 ## 5. Tổng hợp đóng góp
 
-Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
+- **Tổng kết toàn chuỗi đã ghép:** `nop_bai/p1/nhom.json` gồm **321 cuboid**, `nop_bai/p2/nhom.json` gồm **19 Track (`gid 1..19`)**, không còn lỗi sai lệch kích thước (>15%), hướng (>15°), lớp hay đứt/trùng `gid` (`khac_biet_p1.csv` = 0 dòng, `khac_biet_p2.csv` = 0 dòng).
+- **Công cụ tự kiểm tra (`tools/kiem_tra.py`):** đạt `0 lỗi, 0 cảnh báo` ở cả Phase 1 và Phase 2 (nhóm 6 người).
+- Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEAM.md) và các tệp `report/team/<MSSV>_<HoTen>.md`.
 
 ## 6. Nếu làm lại (đề xuất bổ sung guideline)
 
