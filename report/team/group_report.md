@@ -6,14 +6,14 @@
 - Số thành viên: 6
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
-| STT | Họ tên / GitHub | MSSV (tự điền) | Khúc (frame) | Vai trò |
-|---:|---|---|---|---|
-| 1 | Nguyễn Hải Nam (`hainam08012004`) | [Điền MSSV] | 0–3 | Trưởng nhóm |
-| 2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`) | [Điền MSSV] | 3–6 | Giữ guideline |
-| 3 | Đặng Văn Lý (`Dang-Van-Ly`) | [Điền MSSV] | 6–9 | Giữ sổ ID |
-| 4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | B22DCCN606 | 9–12 | QC |
-| 5 | G. Bảo (`GBao294`) | [Điền MSSV] | 12–17 | Kiểm hướng & kích thước |
-| 6 | Nguyễn Thành Đạt (`NGUYENTHANHDATHH`) | [Điền MSSV] | 17–24 | Viết báo cáo |
+| STT | Họ tên / GitHub                            | MSSV (tự điền) | Khúc (frame) | Vai trò                 |
+| --: | ------------------------------------------ | -------------- | ------------ | ----------------------- |
+|   1 | Nguyễn Hải Nam (`hainam08012004`)          | [Điền MSSV]    | 0–3          | Trưởng nhóm             |
+|   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | [Điền MSSV]    | 3–6          | Giữ guideline           |
+|   3 | Đặng Văn Lý (`Dang-Van-Ly`)                | [Điền MSSV]    | 6–9          | Giữ sổ ID               |
+|   4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | B22DCCN606     | 9–12         | QC                      |
+|   5 | G. Bảo (`GBao294`)                         | [Điền MSSV]    | 12–17        | Kiểm hướng & kích thước |
+|   6 | Nguyễn Thành Đạt (`NGUYENTHANHDATHH`)      | 2A202603258    | 17–24        | Viết báo cáo            |
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
 
@@ -24,10 +24,10 @@
 
 Số liệu từ công cụ `tools/ghep.py` ở lần ghép trên bản gốc `goc/` (trước kiểm chéo) và trên bản sau khi nhóm QC/QA chỉnh sửa:
 
-| Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
-|---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | 2 | 0 | Lệch kích thước xe buýt (`Truck`) ở frame 6 và sót người đi bộ bị che (`Pedestrian`) ở frame 12 |
-| Phase 2 (`khac_biet_p2.csv`) | 0 | 0 | Rà soát gán `gid` cho vật 1-frame tại ranh giới khúc (`frame 3`, `frame 12`) và trạng thái `Occluded (Q)` |
+| Phase                        | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất                                                                                   |
+| ---------------------------- | -----------------------: | --------------------: | --------------------------------------------------------------------------------------------------------- |
+| Phase 1 (`khac_biet_p1.csv`) |                        2 |                     0 | Lệch kích thước xe buýt (`Truck`) ở frame 6 và sót người đi bộ bị che (`Pedestrian`) ở frame 12           |
+| Phase 2 (`khac_biet_p2.csv`) |                        0 |                     0 | Rà soát gán `gid` cho vật 1-frame tại ranh giới khúc (`frame 3`, `frame 12`) và trạng thái `Occluded (Q)` |
 
 ## 4. Ba ca khó nhất
 
