@@ -4,7 +4,7 @@
 
 - Họ tên: Đỗ Anh Hoàng (`AnhHoangDepTrai`)
 - MSSV: 2A202604061
-- Email: AnhHoangDepTrai@users.noreply.github.com
+- Email: anhhoang100501@gmail.com
 - STT trong nhóm (khớp `2.json`): 2
 - Khúc phụ trách (frame): `3–6`
 - Vai trò trong nhóm: Giữ guideline (`QUYET_DINH.md`; QC khúc 3)

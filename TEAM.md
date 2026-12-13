@@ -13,7 +13,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | STT | Họ tên                                     | MSSV        | Email                                    | Khúc (frame) | Vai trò                                                                             |
 | --: | ------------------------------------------ | ----------- | ---------------------------------------- | ------------ | ----------------------------------------------------------------------------------- |
 |   1 | Nguyễn Hải Nam (`hainam08012004`)          | 2A202603309 | hainam08012004@users.noreply.github.com  | 0–3          | Trưởng nhóm (`TEAM.md`, ghép `tools/ghep.py`, nộp form P1, quản lý repo; QC khúc 2) |
-|   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | 2A202604061 | AnhHoangDepTrai@users.noreply.github.com | 3–6          | Giữ guideline (`QUYET_DINH.md`; QC khúc 3)                                          |
+|   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | 2A202604061 | anhhoang100501@gmail.com                 | 3–6          | Giữ guideline (`QUYET_DINH.md`; QC khúc 3)                                          |
 |   3 | Đặng Thị Vân Ly (`Dang-Van-Ly`)            | 2A202603315 | Dang-Van-Ly@users.noreply.github.com     | 6–9          | Giữ sổ ID (`SO_ID.csv`; QC khúc 4)                                                  |
 |   4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | 2A202604034 | 149oanh@gmail.com                        | 9–12         | QC (`KIEM_CHEO.md`; QC khúc 5)                                                      |
 |   5 | G. Bảo (`GBao294`)                         | [Điền MSSV] | GBao294@users.noreply.github.com         | 12–17        | Kiểm hướng và kích thước (rà frame gối & `khac_biet*.csv`; QC khúc 6)               |
