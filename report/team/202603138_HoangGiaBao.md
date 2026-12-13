@@ -2,9 +2,9 @@
 
 ## 1. Thông tin thành viên
 
-- Họ tên: G. Bảo (`GBao294`)
-- MSSV: [Điền MSSV của bạn]
-- Email: [Điền Email của bạn]
+- Họ tên: Hoàng Gia Bảo
+- MSSV: 2A202603138
+- Email: 26ai.baohg@vinuni.edu.vn
 - STT trong nhóm (khớp `5.json`): 5
 - Khúc phụ trách (frame): `12–17`
 - Vai trò trong nhóm: Kiểm hướng và kích thước (rà frame gối & `khac_biet*.csv`; QC khúc 6)
