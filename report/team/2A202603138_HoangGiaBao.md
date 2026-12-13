@@ -1,4 +1,4 @@
-# Báo cáo cá nhân — GBao-GBao294
+# Báo cáo cá nhân — Hoàng Gia Bảo
 
 ## 1. Thông tin thành viên
 
