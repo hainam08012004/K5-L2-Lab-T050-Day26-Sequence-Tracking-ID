@@ -12,7 +12,7 @@
 |   2 | Đỗ Anh Hoàng (`AnhHoangDepTrai`)           | 2A202604061 | 3–6          | Giữ guideline           |
 |   3 | Đặng Thị Vân Ly (`Dang-Van-Ly`)            | 2A202603315 | 6–9          | Giữ sổ ID               |
 |   4 | Đỗ Thị Kim Oanh (`DoThiKimOanhB22DCCN606`) | 2A202604034 | 9–12         | QC                      |
-|   5 | G. Bảo (`GBao294`)                         | [Điền MSSV] | 12–17        | Kiểm hướng & kích thước |
+|   5 | Hoàng Gia Bảo (`GBao294`)                  | 2A202603138 | 12–17        | Kiểm hướng & kích thước |
 |   6 | Nguyễn Thành Đạt (`NGUYENTHANHDATHH`)      | 2A202603258 | 17–24        | Viết báo cáo            |
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
